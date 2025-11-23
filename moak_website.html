@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M.O.A.K - Hyper Gaming Portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+<style>
+/* --- GLOBAL --- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Press Start 2P', monospace;
+  background: #000;
+  overflow-x: hidden;
+  color: #fff;
+}
+
+/* --- ULTRA ANIMATED BACKGROUND --- */
+.bg {
+  position: fixed;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, #12001a, #000000 70%);
+  animation: rotatebg 25s linear infinite;
+  z-index: -2;
+}
+@keyframes rotatebg {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* --- CYBER GRID LINES --- */
+.grid {
+  position: fixed;
+  inset: 0;
+  background-image: linear-gradient(rgba(255,0,255,0.05) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,0,255,0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+  animation: movegrid 8s linear infinite;
+  z-index: -1;
+}
+@keyframes movegrid {
+  0% { background-position: 0 0; }
+  100% { background-position: 40px 40px; }
+}
+
+/* --- NEON HEADER --- */
+header {
+  padding: 40px 0;
+  text-align: center;
+  font-size: 2.6em;
+  animation: neonPulse 1.5s infinite alternate;
+  color: #ff00ea;
+}
+@keyframes neonPulse {
+  0% { text-shadow: 0 0 20px #ff00ea, 0 0 40px #ff006a; }
+  100% { text-shadow: 0 0 40px #ff00ea, 0 0 80px #ff006a; }
+}
+
+/* --- NAVBAR --- */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  background: rgba(0,0,0,0.6);
+  padding: 25px;
+  backdrop-filter: blur(5px);
+}
+nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9em;
+  transition: 0.2s;
+}
+nav a:hover {
+  color: #ff00ff;
+  text-shadow: 0 0 10px #ff00ff;
+}
+
+/* --- SECTIONS --- */
+section { padding: 70px 20px; text-align: center; }
+section h2 { margin-bottom: 35px; color: #ff00ff; text-shadow: 0 0 12px #ff00ff; }
+
+/* --- CARDS --- */
+.card {
+  background: rgba(20, 0, 35, 0.8);
+  display: inline-block;
+  width: 300px;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px #550055;
+  transition: 0.4s;
+  transform: perspective(600px) rotateY(0deg);
+}
+.card:hover {
+  transform: perspective(600px) rotateY(12deg) scale(1.08);
+  box-shadow: 0 0 40px #ff00ff;
+}
+
+/* BUTTON */
+.btn {
+  padding: 14px 24px;
+  border: none;
+  background: #ff00aa;
+  border-radius: 10px;
+  color: #fff;
+  margin-top: 15px;
+  font-size: 0.7em;
+  cursor: pointer;
+  box-shadow: 0 0 12px #ff00aa;
+  transition: 0.2s;
+}
+.btn:hover {
+  background: #ff00ff;
+  box-shadow: 0 0 22px #ff00ff;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 35px;
+  color: #999;
+  background: rgba(0,0,0,0.6);
+  margin-top: 50px;
+  backdrop-filter: blur(5px);
+}
+</style>
+</head>
+<body>
+<div class="bg"></div>
+<div class="grid"></div>
+
+<header>M.O.A.K — CYBER GAMING REALM</header>
+
+<nav>
+  <a href="#about">درباره ما</a>
+  <a href="#games">بازی‌ها</a>
+  <a href="#download">دانلود</a>
+  <a href="#contact">تماس</a>
+</nav>
+
+<section id="about">
+  <h2>درباره M.O.A.K</h2>
+  <p>اینجا قلمرو MASTER OF ARTS KING است؛ جایی که بازی‌ها فقط ساخته نمی‌شوند… خلق می‌شوند.</p>
+</section>
+
+<section id="games">
+  <h2>بازی‌ها</h2>
+
+  <div class="card">
+    <h3>MASTER MINER</h3>
+    <p>نسخه موبایل با کنترل حرکتی + سیستم ارتقاء.</p>
+    <button class="btn">دانلود دمو</button>
+  </div>
+
+  <div class="card">
+    <h3>PROJECT DARK CORE</h3>
+    <p>یک بازی شبیه سایبرپانک، کاملاً مخفی در حال توسعه…</p>
+    <button class="btn">به زودی</button>
+  </div>
+</section>
+
+<section id="download">
+  <h2>دانلود</h2>
+  <p>آخرین نسخه‌های منتشر شده M.O.A.K را از اینجا بردار.</p>
+  <button class="btn">دانلود Master Miner</button>
+</section>
+
+<section id="contact">
+  <h2>تماس</h2>
+  <p>برای همکاری پیام بده — دنیای ما تازه شروع شده.</p>
+  <button class="btn">ارسال پیام</button>
+</section>
+
+<footer>© 2025 — M.O.A.K. All Rights Reserved.</footer>
+
+</body>
+</html>
